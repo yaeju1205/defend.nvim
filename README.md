@@ -1,6 +1,7 @@
 # defend.nvim
 defend.nvim was created to defend characters
-upgrade plugin for [warp.nvim](https://github.com/yaeju1205/warp.nvim)
+
+defend.nvim is upgraded version for [warp.nvim](https://github.com/yaeju1205/warp.nvim)
 
 ## Installation
 no setup, use plugin methods
