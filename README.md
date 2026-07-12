@@ -12,5 +12,3 @@ lazy.nvim
     "yaeju1205/defend.nvim",
 }
 ```
-
-# defend.nvim
